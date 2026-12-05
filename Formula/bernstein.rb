@@ -4,8 +4,8 @@ class Bernstein < Formula
   desc "An open-source governance layer for AI agents"
   homepage "https://github.com/sipyourdrink-ltd/bernstein"
   # URL and sha256 are auto-updated by CI on each release
-  url "https://files.pythonhosted.org/packages/source/b/bernstein/bernstein-4.0.3.tar.gz"
-  sha256 "fb7c1c0d0cbd3979a61f9d501e1d9d9078e8e15ca7bc26dd31a7a3451914345f"
+  url "https://files.pythonhosted.org/packages/source/b/bernstein/bernstein-4.0.4.tar.gz"
+  sha256 "80e14adae7d021ac5dda8c1639380e0f97853d581b38d9f7e38e28714425b2b2"
   license "Apache-2.0"
   head "https://github.com/sipyourdrink-ltd/bernstein.git", branch: "main"
 
